@@ -1,37 +1,47 @@
 # Hey, I'm Khushboo 👋
 
-I'm an enthusiast learner who learns by building things from scratch.
-Curious about how things work under the hood — from UI interactions to intelligent systems.
-Currently exploring the intersection of web development and AI/ML.
+**M.Sc. Data Science Student | Machine Learning | Applied AI | Open Source**
+
+I'm a Data Science student at **Dhirubhai Ambani University**, with an undergraduate background in Information Technology.
+
+I'm driven by curiosity about how things work beneath the surface and how theoretical concepts translate into practical solutions. I enjoy exploring algorithms, experimenting with ideas, and building projects that turn knowledge into something tangible.
+
+My learning journey is iterative: explore, build, fail, understand, and improve. I'm particularly interested in Machine Learning, data-driven problem solving, and contributing to open-source projects.
 
 ---
 
-### 🌱 What I'm into
-- Building frontend projects to sharpen my fundamentals
-- Exploring AI/ML — especially how it can solve real-world problems
-- Contributed to open source (GSSOC'25)
+### Areas of Interest
+
+- Machine Learning & Artificial Intelligence
+- Data Science & Statistical Learning
+- Applied ML and Real-world Problem Solving
+- Open Source Development
+
+### Technical Skills
+
+| Category         | Technologies         |
+| ---------------- | -------------------- |
+| Languages        | Python, SQL, Java, C |
+| Data Science     | NumPy, Pandas        |
+| Machine Learning | Scikit-learn         |
+| Databases        | PostgreSQL           |
+| Tools            | Git, GitHub          |
+
+### Open Source
+
+**GirlScript Summer of Code 2025 — Contributor**
+
+Interested in contributing to open-source projects, learning from real-world codebases, and collaborating with the developer and ML communities.
 
 ---
 
-### 🛠️ What I work with
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+### GitHub Statistics
 
----
+![GitHub Stats](./profile/stats.svg)
 
-### 📂 What you'll find here
-- **Sandbox** — experiments and projects I built to understand how things work
-- **Open source contributions** — repos I've forked and contributed to
-- **Practice repos** — me learning in public, nothing hidden
+![Top Languages](./profile/top-langs.svg)
 
----
 
-### 📊 Stats
 
-![Khushboo's GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=Khushboo282&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Khushboo282&layout=compact&theme=tokyonight&hide_border=true)
-![GitHub Streak](https://streak-stats.demolab.com?user=Khushboo282&theme=tokyonight&hide_border=true)
+*Always learning. Always experimenting. Always building.*
